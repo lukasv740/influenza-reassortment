@@ -14,7 +14,7 @@ echo "==========================================="
 cd "$SLURM_SUBMIT_DIR"
 
 source /biohpc/apps/miniforge3/etc/profile.d/mamba.sh
-mamba activate ngs_core
+mamba activate influenza-reassortment
 
 MAPPED_DIR=data/interim/mapped
 

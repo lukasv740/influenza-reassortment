@@ -14,7 +14,7 @@ cd "$SLURM_SUBMIT_DIR"
 
 # Source and activate mamba
 source /biohpc/apps/miniforge3/etc/profile.d/mamba.sh
-mamba activate ngs_core
+mamba activate influenza-reassortment
 
 SPLASH_DIR=data/raw
 

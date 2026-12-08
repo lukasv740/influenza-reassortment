@@ -6,3 +6,6 @@ dependencies:
   - biopython
   - pandas
   - scikit-learn
+  - pip:
+    - torch
+    - multimolecule
